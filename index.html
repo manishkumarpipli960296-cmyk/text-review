@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+
+<title>Text Review | Official Community</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#080d19;
+    color:white;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+header{
+    padding:20px 0;
+    border-bottom:1px solid #202b40;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:23px;
+    font-weight:bold;
+    color:#39e6b0;
+}
+
+.logo span{
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:75px 15px 55px;
+}
+
+.tag{
+    display:inline-block;
+    background:#142e2d;
+    color:#39e6b0;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:13px;
+    margin-bottom:22px;
+}
+
+h1{
+    font-size:45px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+h1 span{
+    color:#39e6b0;
+}
+
+.hero p{
+    max-width:650px;
+    margin:0 auto 30px;
+    color:#aeb9cb;
+    font-size:16px;
+}
+
+.btn{
+    display:inline-block;
+    background:#20c997;
+    color:#06130f;
+    padding:15px 32px;
+    border-radius:9px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:16px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#42e6b6;
+    transform:translateY(-3px);
+}
+
+.section{
+    padding:55px 0;
+    text-align:center;
+}
+
+.section h2{
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.section p{
+    color:#aeb9cb;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:35px;
+}
+
+.card{
+    background:#111b2d;
+    border:1px solid #26354d;
+    padding:28px 20px;
+    border-radius:15px;
+}
+
+.card .icon{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#39e6b0;
+}
+
+.card p{
+    font-size:14px;
+}
+
+.telegram{
+    background:linear-gradient(135deg,#102c31,#14213b);
+    border:1px solid #275a59;
+    border-radius:18px;
+    padding:45px 20px;
+    text-align:center;
+    margin:30px auto 60px;
+}
+
+.telegram h2{
+    font-size:29px;
+    margin-bottom:12px;
+}
+
+.telegram p{
+    color:#b5c5d4;
+    margin-bottom:25px;
+}
+
+footer{
+    border-top:1px solid #26354d;
+    padding:25px 10px;
+    text-align:center;
+    color:#8492a7;
+    font-size:13px;
+}
+
+@media(max-width:700px){
+
+    h1{
+        font-size:33px;
+    }
+
+    .hero{
+        padding:60px 10px 40px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .section h2{
+        font-size:25px;
+    }
+
+    .telegram h2{
+        font-size:24px;
+    }
+
+    .btn{
+        width:100%;
+        max-width:300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container nav">
+        <div class="logo">TEXT <span>REVIEW</span></div>
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="tag">WELCOME TO TEXT REVIEW COMMUNITY</div>
+
+    <h1>
+        Explore The World Of
+        <span>Text Review</span>
+    </h1>
+
+    <p>
+        Join our community to explore text review
+        concepts, writing skills, review guidelines
+        and useful learning resources.
+    </p>
+
+    <a href="#telegram" class="btn">
+        Join Our Telegram →
+    </a>
+
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2>What You Will Explore</h2>
+        <p>Learn and improve your text review skills.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">📝</div>
+                <h3>Text Writing</h3>
+                <p>
+                    Explore writing techniques and
+                    improve your communication skills.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">⭐</div>
+                <h3>Review Skills</h3>
+                <p>
+                    Understand how to create clear,
+                    honest and useful reviews.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📚</div>
+                <h3>Learning Resources</h3>
+                <p>
+                    Get useful information and
+                    educational resources.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="container" id="telegram">
+
+    <div class="telegram">
+
+        <h2>Join Our Telegram Channel</h2>
+
+        <p>
+            Connect with our community and get
+            the latest text review updates.
+        </p>
+
+        <!-- ADD YOUR TELEGRAM LINK HERE -->
+
+        <a href="https://t.me/YOUR_CHANNEL"
+           class="btn"
+           target="_blank"
+           rel="noopener noreferrer">
+            ✈ JOIN TELEGRAM NOW
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Text Review. All Rights Reserved.</p>
+    <p>Educational information only. No guaranteed income or results.</p>
+</footer>
+
+</body>
+</html>
